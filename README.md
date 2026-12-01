@@ -1,3 +1,5 @@
+**Archived.** I built ATC to explore a unified API and workspace layer for coding agents and persistent terminals. Rex now covers most of what I needed here, and the remaining pieces are moving into [Atelier](https://github.com/jeremytondo/atelier). Kept public for reference.
+
 # ATC
 
 ## Overview
